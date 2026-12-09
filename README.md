@@ -2,7 +2,7 @@
 
 A console-based hospital management system written in Python using object-oriented programming. Built as university coursework (Computer Programming, Jan 2026).
 
-**Author:** Abhishek Bhaleth
+**Author:** Abhishek
 
 ## Features
 - Admin login with a retry loop for wrong details
