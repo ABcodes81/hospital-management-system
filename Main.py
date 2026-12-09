@@ -1,5 +1,5 @@
 # Hospital Management System
-# Author: Abhishek Bhaleth
+# Author: Abhishek 
 # Run with: python Main.py
 
 # Imported Admin, Doctor and Patient
